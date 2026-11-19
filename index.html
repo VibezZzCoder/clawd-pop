@@ -2,6 +2,7 @@
 <html lang="en">
   <head>
     <meta charset="utf-8" />
+    <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self' 'sha256-AA/R5+Hvo981gPs9/xL9Lw8FeVXe6wevCaawMe0SBEk='; style-src 'sha256-koQMijGkmh2fnFa2XF98C0NJX0tH1gal+8jG5i5vgjU='; img-src data:; manifest-src blob:; worker-src 'none'; base-uri 'none'; form-action 'none'">
     <!-- No scale limit here, so menus stay zoomable. `ui/TouchLayer.ts` adds
          `maximum-scale=1, user-scalable=no` only while the touch controls are
          on screen: Firefox on iOS zoomed mid-fight, and nothing in play could
@@ -4371,6 +4372,6 @@
       </div>
     </div>
 
-  <script id="boot-loader" data-webgl="./assets/index-B46czB_R.js" data-webgpu="./assets/webgpu-Bt3QqKDW.js">(function(){const n=document.currentScript.dataset,c=new URLSearchParams(location.search),a=(t,r)=>{const o=document.createElement("script");o.type="module",o.src=t,r&&(o.onerror=r),document.head.appendChild(o)};let e=c.get("renderer");if(!["auto","webgpu","webgl","webgpu-strict"].includes(e))try{e=JSON.parse(localStorage.getItem("clawdpop.options.v1")).renderer}catch{e=null}const i=navigator,l=typeof matchMedia=="function"&&matchMedia("(pointer: coarse)").matches&&(i.maxTouchPoints??0)>=1;if(e==="webgl"||l&&!(e==="webgpu"||e==="webgpu-strict"))return a(n.webgl);const s=t=>{const r=e==="webgpu-strict";if(!t&&!r)return a(n.webgl);a(n.webgpu,r?void 0:()=>{c.set("renderer","webgl"),c.set("fallback","module-load-failed"),location.replace(`?${c}${location.hash}`)})},u=i.gpu;if(!u)return s(null);Promise.race([u.requestAdapter({powerPreference:"high-performance"}),new Promise(t=>{setTimeout(t,3e3)})]).then(s,()=>s(null))})();</script>
+  <script id="boot-loader" data-webgl="./assets/index-k-Lt3pSE.js" data-webgpu="./assets/webgpu-Dqd78nLy.js">(function(){const n=document.currentScript.dataset,c=new URLSearchParams(location.search),a=(t,r)=>{const o=document.createElement("script");o.type="module",o.src=t,r&&(o.onerror=r),document.head.appendChild(o)};let e=c.get("renderer");if(!["auto","webgpu","webgl","webgpu-strict"].includes(e))try{e=JSON.parse(localStorage.getItem("clawdpop.options.v1")).renderer}catch{e=null}const i=navigator,l=typeof matchMedia=="function"&&matchMedia("(pointer: coarse)").matches&&(i.maxTouchPoints??0)>=1;if(e==="webgl"||l&&!(e==="webgpu"||e==="webgpu-strict"))return a(n.webgl);const s=t=>{const r=e==="webgpu-strict";if(!t&&!r)return a(n.webgl);a(n.webgpu,r?void 0:()=>{c.set("renderer","webgl"),c.set("fallback","module-load-failed"),location.replace(`?${c}${location.hash}`)})},u=i.gpu;if(!u)return s(null);Promise.race([u.requestAdapter({powerPreference:"high-performance"}),new Promise(t=>{setTimeout(t,3e3)})]).then(s,()=>s(null))})();</script>
 </body>
 </html>
