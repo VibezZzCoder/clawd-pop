@@ -2,7 +2,7 @@
 <html lang="en">
   <head>
     <meta charset="utf-8" />
-    <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self' 'sha256-AA/R5+Hvo981gPs9/xL9Lw8FeVXe6wevCaawMe0SBEk='; style-src 'sha256-koQMijGkmh2fnFa2XF98C0NJX0tH1gal+8jG5i5vgjU='; img-src data:; manifest-src blob:; worker-src 'none'; base-uri 'none'; form-action 'none'">
+    <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self' 'sha256-AA/R5+Hvo981gPs9/xL9Lw8FeVXe6wevCaawMe0SBEk='; style-src 'sha256-DuxXUEQ8G2I7nDKDS4vdIveETpbn+a0ZSWo0e9vakak='; img-src data:; manifest-src blob:; worker-src 'none'; base-uri 'none'; form-action 'none'">
     <!-- No scale limit here, so menus stay zoomable. `ui/TouchLayer.ts` adds
          `maximum-scale=1, user-scalable=no` only while the touch controls are
          on screen: Firefox on iOS zoomed mid-fight, and nothing in play could
@@ -3607,6 +3607,22 @@
          animation, because the entrance's fill would outrank a plain opacity. */
       #ending.victory.ending-card .ending-banner { animation: ending-give-way 260ms ease-out both; }
       #ending.victory.ending-card .ending-flash { animation: ending-give-way 400ms ease-out both; }
+      #ending.epilogue .ending-banner,
+      #ending.epilogue .ending-flash,
+      #ending.epilogue.black .ending-skip { display: none; }
+      /* Keep the whole physical screen and both subjects on very tall
+         and very wide displays. The cutaway camera fits this same 1.7:1. */
+      #ending.epilogue:not(.ending-card):not(.black)::before {
+        content: "";
+        position: absolute;
+        inset: 0;
+        margin: auto;
+        width: min(100%, 170dvh);
+        height: min(100%, 58.824vw);
+        box-shadow: 0 0 0 100vmax #03070d;
+        background: radial-gradient(ellipse, transparent 54%, rgba(1, 7, 15, 0.46) 108%);
+      }
+      #ending.epilogue.black:not(.ending-card) { background: #000; }
       #ending .ending-banner::before,
       #ending .ending-banner::after {
         content: '';
@@ -4372,6 +4388,6 @@
       </div>
     </div>
 
-  <script id="boot-loader" data-webgl="./assets/index-k-Lt3pSE.js" data-webgpu="./assets/webgpu-Dqd78nLy.js">(function(){const n=document.currentScript.dataset,c=new URLSearchParams(location.search),a=(t,r)=>{const o=document.createElement("script");o.type="module",o.src=t,r&&(o.onerror=r),document.head.appendChild(o)};let e=c.get("renderer");if(!["auto","webgpu","webgl","webgpu-strict"].includes(e))try{e=JSON.parse(localStorage.getItem("clawdpop.options.v1")).renderer}catch{e=null}const i=navigator,l=typeof matchMedia=="function"&&matchMedia("(pointer: coarse)").matches&&(i.maxTouchPoints??0)>=1;if(e==="webgl"||l&&!(e==="webgpu"||e==="webgpu-strict"))return a(n.webgl);const s=t=>{const r=e==="webgpu-strict";if(!t&&!r)return a(n.webgl);a(n.webgpu,r?void 0:()=>{c.set("renderer","webgl"),c.set("fallback","module-load-failed"),location.replace(`?${c}${location.hash}`)})},u=i.gpu;if(!u)return s(null);Promise.race([u.requestAdapter({powerPreference:"high-performance"}),new Promise(t=>{setTimeout(t,3e3)})]).then(s,()=>s(null))})();</script>
+  <script id="boot-loader" data-webgl="./assets/index-zsTyHLf3.js" data-webgpu="./assets/webgpu-l1bVPaku.js">(function(){const n=document.currentScript.dataset,c=new URLSearchParams(location.search),a=(t,r)=>{const o=document.createElement("script");o.type="module",o.src=t,r&&(o.onerror=r),document.head.appendChild(o)};let e=c.get("renderer");if(!["auto","webgpu","webgl","webgpu-strict"].includes(e))try{e=JSON.parse(localStorage.getItem("clawdpop.options.v1")).renderer}catch{e=null}const i=navigator,l=typeof matchMedia=="function"&&matchMedia("(pointer: coarse)").matches&&(i.maxTouchPoints??0)>=1;if(e==="webgl"||l&&!(e==="webgpu"||e==="webgpu-strict"))return a(n.webgl);const s=t=>{const r=e==="webgpu-strict";if(!t&&!r)return a(n.webgl);a(n.webgpu,r?void 0:()=>{c.set("renderer","webgl"),c.set("fallback","module-load-failed"),location.replace(`?${c}${location.hash}`)})},u=i.gpu;if(!u)return s(null);Promise.race([u.requestAdapter({powerPreference:"high-performance"}),new Promise(t=>{setTimeout(t,3e3)})]).then(s,()=>s(null))})();</script>
 </body>
 </html>

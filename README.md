@@ -18,6 +18,8 @@ music. No image, sound or font files ship with it.
 
 - **A new laboratory every run.** Rooms, corridors, side labs, props and
   hazards are laid out from a seed; replaying a seed rebuilds the same facility.
+- **Someone’s on the night shift.** Look through the observation windows.
+  If you spot Codex asleep at his terminal, step closer.
 - **Seven or eight sectors to hold.** Each fight introduces something: Walkers
   first, then Runners, Unstables, Leapers, Spitters and Heavies, each announced
   the first time it appears.

@@ -3,7 +3,7 @@
 `Clawd Pop 3D` is released under the MIT License. See `LICENSE`.
 
 This is an independent, unofficial fan project and prototype. The game draws
-on the `Clawd` character concept and name, user-provided reference materials,
+on the `Clawd` and `Codex` character concepts and names, user-provided reference materials,
 and creative inspiration from the sibling `Clawd Splat` project. These
 references are included only as fan-created or user-provided inspiration for
 this local game.
